@@ -14,10 +14,16 @@ describe("site url 基准", () => {
     vi.resetModules();
   });
 
-  it("未配置时回退到线上真实入口(https,无端口)", async () => {
+  it("未配置时使用本地开发地址", async () => {
     delete process.env.NEXT_PUBLIC_SITE_URL;
     const { siteUrl } = await import("@/lib/site");
-    expect(siteUrl).toBe("https://example.invalid");
+    expect(siteUrl).toBe("http://localhost:3000");
+  });
+
+  it("空白配置也使用本地开发地址", async () => {
+    process.env.NEXT_PUBLIC_SITE_URL = "  ";
+    const { siteUrl } = await import("@/lib/site");
+    expect(siteUrl).toBe("http://localhost:3000");
   });
 
   it("配置后以配置为准,并去掉尾斜杠", async () => {

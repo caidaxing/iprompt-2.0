@@ -67,3 +67,31 @@ prisma/dev.db.backup-*
 # 案例图本地化产物(约 7000 张 / 2GB,由 scripts/localize-case-images.mjs + manifest 重建,不进仓库)
 # 该目录随 rsync 发版,不依赖 git 分发；如要版本化，应走对象存储/CDN，而不是提交进 git
 /public/images/cases/localized/
+
+# 本机凭据及数据库文件
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+.netrc
+.pypirc
+credentials.json
+secrets.json
+service-account-*.json
+token.json
+quantzz_token.json
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*-wal
+*.sqlite*-shm
+prod.db.*

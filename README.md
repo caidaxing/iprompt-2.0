@@ -102,3 +102,7 @@ src/
 
 - 案例与图片逆向整理自开源项目 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)(MIT License),并接入 jau123/nanobanana-trending-prompts、YouMind-OpenLab 系列、jamez-bondos/awesome-gpt4o-images 等生态仓库,遵循其许可协议并在此致谢
 - 部分案例中文描述为 AI 撰写;平台代码与设计(iPrompt Studio)版权归项目作者所有
+
+## 站点地址
+
+上线前请在构建环境设置 NEXT_PUBLIC_SITE_URL 为站点的完整公开地址。未配置或留空时使用 http://localhost:3000。修改后请重新构建。

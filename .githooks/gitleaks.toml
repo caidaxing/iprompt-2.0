@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "fixed-query-credential"
+description = "请求地址中含有固定的认证参数"
+regex = '(?i)[?&](?:token|access_token|api_key|apikey)=([a-z0-9_-]{24,})'
+secretGroup = 1
